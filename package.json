@@ -1,0 +1,16 @@
+{
+  "name": "vizta-docx-service",
+  "version": "1.0.0",
+  "description": "ILAW Lesson Plan DOCX generator for Vizta Systems",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "docx": "^9.6.1",
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
